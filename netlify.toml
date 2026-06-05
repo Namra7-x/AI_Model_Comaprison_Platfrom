@@ -3,6 +3,24 @@
   publish = "dist"
 
 [[redirects]]
+  from = "/openrouter/*"
+  to = "https://openrouter.ai/:splat"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/benchlm/*"
+  to = "https://benchlm.ai/:splat"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/zeroeval/*"
+  to = "https://api.zeroeval.com/:splat"
+  status = 200
+  force = true
+
+[[redirects]]
   from = "/*"
   to = "/index.html"
   status = 200

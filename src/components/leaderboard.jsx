@@ -29,7 +29,7 @@ async function fetchBenchmark(id) {
   return cachedFetch(
     cacheKey(id),
     async () => {
-      const res = await fetch(`https://api.zeroeval.com/leaderboard/benchmarks/${id}`);
+      const res = await fetch(`/zeroeval/leaderboard/benchmarks/${id}`);
       if (!res.ok) throw new Error(`${id}: ${res.status}`);
       return res.json();
     },
